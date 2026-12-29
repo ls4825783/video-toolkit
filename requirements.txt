@@ -1,0 +1,9 @@
+# No third-party packages are required to run assemble.py, captions.py, or qc.py.
+# Python 3.10+ standard library only.
+#
+# System requirement (not installed by pip):
+#   ffmpeg and ffprobe on PATH, FFmpeg 4.4 or newer, built with libx264 and AAC.
+#   Optional: set FFMPEG and FFPROBE to the binary paths.
+#
+# Test dependency:
+pytest>=7.0
